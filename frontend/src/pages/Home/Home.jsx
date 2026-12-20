@@ -214,7 +214,7 @@ const Home = () => {
         />
       )}
       <button
-        className="btn-primary size-14 flex items-center justify-center rounded-full absolute bottom-8 right-8 hover:rotate-90 transition-all duration-300 "
+        className="btn-primary size-14 flex items-center justify-center rounded-full fixed bottom-8 right-8 hover:rotate-90 transition-all duration-300 "
         onClick={() => {
           setOpenEditNoteModal({ isShown: true, data: null, type: "add" });
         }}
