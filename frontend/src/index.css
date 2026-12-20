@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@import "tailwindcss";
+
+/* :root {
+  --color-primary: #2b85ff;
+  --color-secondary: #ef863e;
+} */
+
+@theme {
+  --color-primary: #2b85ff;
+  --color-secondary: #ef863e;
+}
+
+@layer base {
+  html {
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    background-color: #fdfeff;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .input-box {
+    @apply w-full text-sm bg-transparent border-[1.5px] px-5 py-3 rounded mb-4 outline-none;
+  }
+
+  .btn-primary {
+    @apply w-full  text-sm bg-primary text-white p-2 cursor-pointer rounded my-1 hover:bg-blue-600 transition-all duration-300;
+  }
+  .btn-red {
+    @apply disabled:cursor-not-allowed disabled:opacity-50 w-fit text-sm bg-red-500 text-white p-2 px-4 cursor-pointer rounded my-1 hover:bg-red-600 transition-all duration-300 border border-red-500 hover:border-red-600;
+  }
+  .btn-white {
+    @apply w-fit text-sm bg-white text-slate-400 hover:text-slate-950 p-2 px-4 cursor-pointer rounded my-1 transition-all duration-300 border border-slate-400 hover:border-slate-950;
+  }
+  .icon-btn {
+    @apply text-xl text-slate-500 cursor-pointer hover:text-primary transition-all duration-300;
+  }
+  .input-label {
+    @apply text-xs text-slate-950 font-semibold;
+  }
+}
